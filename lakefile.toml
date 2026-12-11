@@ -1,0 +1,5 @@
+name = "doubao-nobel-upr-universal-periodic-review-peace-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
